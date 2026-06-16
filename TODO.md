@@ -1,0 +1,9 @@
+- [x] Add Firebase config files (firebase.json, firebaserc)
+- [x] Create Cloud Functions entry (functions/index.js) with Express handling for existing routes:
+      - POST /api/upload (upload to Firebase Storage)
+      - GET /api/photos (list from Storage + return download URLs)
+      - GET /api/health
+- [ ] Refactor backend logic out of server.js (or reuse) to avoid local ./uploads disk
+- [x] Update package.json dependencies/scripts for Functions
+- [x] Keep frontend unchanged (public/app.js still uses /api/upload and /api/photos)
+- [ ] Verify deploy instructions in README.md
